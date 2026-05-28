@@ -1,0 +1,17 @@
+/* src/styles.css */
+.hover-zoom img {
+    transition: transform 0.3s ease;
+}
+
+.hover-zoom:hover img {
+    transform: scale(1.05);
+}
+
+.play-button {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.hover-zoom:hover .play-button {
+    opacity: 1;
+}

@@ -1,0 +1,175 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Melody Sphere Logo</title>
+  <desc>A glowing sphere composed of musical wave rings with a musical note at center, representing Melody Sphere</desc>
+
+  <defs>
+    <!-- Deep space background gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f0a1e"/>
+      <stop offset="100%" stop-color="#060310"/>
+    </radialGradient>
+
+    <!-- Sphere core glow -->
+    <radialGradient id="sphereCore" cx="42%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="35%" stop-color="#7c3aed"/>
+      <stop offset="70%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#1e0a3c"/>
+    </radialGradient>
+
+    <!-- Outer glow -->
+    <radialGradient id="outerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="60%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Ring shimmer gradient -->
+    <linearGradient id="ringGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0abfc" stop-opacity="0.1"/>
+      <stop offset="30%" stop-color="#e879f9" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#f5d0fe" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#e879f9" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f0abfc" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="ringGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.1"/>
+      <stop offset="30%" stop-color="#6366f1" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#a5b4fc" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#6366f1" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="ringGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.05"/>
+      <stop offset="30%" stop-color="#10b981" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#6ee7b7" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#10b981" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <!-- Highlight gloss -->
+    <radialGradient id="gloss" cx="35%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Note gradient -->
+    <linearGradient id="noteGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d0fe"/>
+      <stop offset="100%" stop-color="#e879f9"/>
+    </linearGradient>
+
+    <!-- Clip circle for sphere -->
+    <clipPath id="sphereClip">
+      <circle cx="256" cy="256" r="168"/>
+    </clipPath>
+
+    <!-- Star points filter simulation via blur -->
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="coreGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="80" fill="url(#bgGrad)"/>
+
+  <!-- Subtle star dots -->
+  <circle cx="60" cy="80" r="1.2" fill="#c084fc" opacity="0.5"/>
+  <circle cx="430" cy="60" r="1.5" fill="#818cf8" opacity="0.4"/>
+  <circle cx="470" cy="140" r="1" fill="#f0abfc" opacity="0.6"/>
+  <circle cx="80" cy="400" r="1.3" fill="#c084fc" opacity="0.4"/>
+  <circle cx="450" cy="430" r="1.2" fill="#818cf8" opacity="0.5"/>
+  <circle cx="100" cy="200" r="0.8" fill="#f5d0fe" opacity="0.5"/>
+  <circle cx="390" cy="320" r="1" fill="#a5b4fc" opacity="0.4"/>
+  <circle cx="150" cy="460" r="1.1" fill="#c084fc" opacity="0.3"/>
+  <circle cx="355" cy="75" r="0.9" fill="#f0abfc" opacity="0.5"/>
+  <circle cx="50" cy="310" r="1.4" fill="#818cf8" opacity="0.35"/>
+
+  <!-- Outer ambient glow -->
+  <circle cx="256" cy="256" r="220" fill="url(#outerGlow)"/>
+
+  <!-- Main sphere -->
+  <circle cx="256" cy="256" r="168" fill="url(#sphereCore)"/>
+
+  <!-- === Elliptical wave rings (musical waveform orbits) === -->
+
+  <!-- Ring 1 — outermost, faint teal -->
+  <ellipse cx="256" cy="256" rx="168" ry="46"
+    fill="none" stroke="url(#ringGrad3)" stroke-width="2.5" opacity="0.55"
+    transform="rotate(-12 256 256)"/>
+
+  <!-- Ring 2 — indigo/purple -->
+  <ellipse cx="256" cy="256" rx="142" ry="38"
+    fill="none" stroke="url(#ringGrad2)" stroke-width="2" opacity="0.7"
+    transform="rotate(8 256 256)"/>
+
+  <!-- Ring 3 — bright pink/fuchsia, primary -->
+  <ellipse cx="256" cy="256" rx="116" ry="30"
+    fill="none" stroke="url(#ringGrad1)" stroke-width="3" opacity="0.9"
+    transform="rotate(-5 256 256)"/>
+
+  <!-- Wave crests on primary ring — pulsing effect via small arcs -->
+  <!-- small bright dots on ring as highlight nodes -->
+  <circle cx="372" cy="253" r="3.5" fill="#f5d0fe" opacity="0.95"/>
+  <circle cx="140" cy="259" r="3.5" fill="#f5d0fe" opacity="0.95"/>
+  <circle cx="256" cy="226" r="3" fill="#e879f9" opacity="0.8"/>
+  <circle cx="256" cy="286" r="3" fill="#e879f9" opacity="0.8"/>
+
+  <!-- Ring 4 — tight inner orbit, brighter -->
+  <ellipse cx="256" cy="256" rx="88" ry="22"
+    fill="none" stroke="#d8b4fe" stroke-width="2.2" opacity="0.65"
+    transform="rotate(15 256 256)"/>
+
+  <!-- === Musical note at center === -->
+  <!-- Note head -->
+  <ellipse cx="252" cy="278" rx="17" ry="13" fill="url(#noteGrad)" transform="rotate(-20 252 278)" filter="url(#coreGlow)"/>
+  <!-- Note stem -->
+  <rect x="265.5" y="218" width="5" height="64" rx="2.5" fill="url(#noteGrad)" filter="url(#coreGlow)"/>
+  <!-- Note flag beam 1 -->
+  <path d="M270.5 218 Q300 228 296 245" fill="none" stroke="url(#noteGrad)" stroke-width="5" stroke-linecap="round" filter="url(#coreGlow)"/>
+  <!-- Note flag beam 2 -->
+  <path d="M270.5 232 Q298 242 293 257" fill="none" stroke="url(#noteGrad)" stroke-width="5" stroke-linecap="round" filter="url(#coreGlow)"/>
+
+  <!-- Gloss highlight on sphere -->
+  <circle cx="256" cy="256" r="168" fill="url(#gloss)"/>
+
+  <!-- Rim light — subtle bright edge bottom-right -->
+  <circle cx="256" cy="256" r="168"
+    fill="none"
+    stroke="#a855f7"
+    stroke-width="1.5"
+    opacity="0.6"/>
+
+  <!-- Text: MELODY -->
+  <text
+    x="256" y="462"
+    text-anchor="middle"
+    font-family="'Georgia', 'Times New Roman', serif"
+    font-size="42"
+    font-weight="700"
+    letter-spacing="10"
+    fill="#f5d0fe">MELODY</text>
+
+  <!-- Text: SPHERE -->
+  <text
+    x="256" y="497"
+    text-anchor="middle"
+    font-family="'Georgia', 'Times New Roman', serif"
+    font-size="19"
+    font-weight="400"
+    letter-spacing="18"
+    fill="#a855f7"
+    opacity="0.9">SPHERE</text>
+
+  <!-- Top accent line -->
+  <line x1="176" y1="60" x2="336" y2="60" stroke="#7c3aed" stroke-width="0.8" opacity="0.5"/>
+
+</svg>
