@@ -5,6 +5,9 @@ export const SPOTIFY_PROVIDER_REFRESH_TOKEN_KEY =
 export const SPOTIFY_OAUTH_SCOPES = [
   "user-read-email",
   "user-read-private",
+  "streaming",
+  "user-modify-playback-state",
+  "user-read-playback-state",
 ].join(" ");
 
 function fallbackCover() {

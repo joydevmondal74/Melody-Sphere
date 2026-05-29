@@ -63,6 +63,8 @@ async function spotifyApiRequest(path, { token, method = "GET", body } = {}) {
       `Spotify playback request failed (${response.status}): ${message || "unknown error"}`
     );
   }
+
+  return response.status !== 204 ? response.json() : undefined;
 }
 
 export async function transferSpotifyPlayback({ token, deviceId, play = false }) {
